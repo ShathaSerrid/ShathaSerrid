@@ -1,26 +1,28 @@
-<img src="images/banner.svg" width="100%" alt="Hi, I'm Chada, a Computer Engineering student at Kuwait University. A drawing of a desk with a cat, a candle, a VR headset, notebooks and a 5K medal.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.gif">
+  <img src="images/banner-light.gif" width="100%" alt="Pixel art of Chada at her desk with a laptop, a VR headset, a candle and a blue Tunisian birdcage with jasmine, next to a window showing Sidi Bou Said. Text: Chada Serrid, Computer Engineering, Kuwait University, class of 2027.">
+</picture>
 
-I like building technology that helps people learn medicine, and I enjoy leading the team that builds it just as much. I graduate in May 2027 and I'm heading towards **project management**.
+I'm a Computer Engineering student at Kuwait University, graduating in May 2027. I build technology that helps people learn medicine, and I like leading the team as much as writing the code.
 
-### Things I've worked on
+## Projects
 
 <p>
-  <a href="https://github.com/JanaAbdelaleem/ItQan"><img src="images/itqan.svg" width="32%" alt="Itqan: VR training where medical students practise with an AI virtual patient"></a>
-  <a href="https://github.com/ShathaSerrid/praxearch"><img src="images/praxearch.svg" width="32%" alt="Praxearch: a search engine for clinical teaching cases"></a>
-  <a href="https://github.com/ShathaSerrid/Automobiles-DataBase"><img src="images/automobiles.svg" width="32%" alt="Automobiles DB: an online marketplace to buy, sell and rent cars"></a>
+  <a href="https://github.com/JanaAbdelaleem/ItQan"><img src="images/itqan.png" width="32%" alt="Itqan: VR patient practice for medical students"></a>
+  <a href="https://github.com/ShathaSerrid/praxearch"><img src="images/praxearch.png" width="32%" alt="Praxearch: a search engine for clinical teaching cases"></a>
+  <a href="https://github.com/ShathaSerrid/Automobiles-DataBase"><img src="images/automobiles.png" width="32%" alt="Automobiles DB: a marketplace to buy, sell and rent cars"></a>
 </p>
 
-**Itqan** is my capstone. I led a team of five, and the committee nominated us in the top three projects.
+**Itqan** is my capstone: a VR simulation where medical students practise with an AI virtual patient. I led the team of five, helped raise about 900 KD in sponsorship, and the committee nominated us in the top three projects.
 
-### What I work with
+## What I work with
 
-🩷 **Unity and C#** for VR  
-💙 **Python, Scrapy and Apache Solr** for search  
-💛 **Sprint planning and sponsorship** for leading the team
+<img src="images/icon-vr.png" width="26" align="center" alt=""> **VR development:** Unity, C#<br>
+<img src="images/icon-search.png" width="26" align="center" alt=""> **Search and data:** Python, Scrapy, Apache Solr<br>
+<img src="images/icon-plan.png" width="26" align="center" alt=""> **Team leadership:** sprint planning, sponsorship, version control
 
-### Away from the keyboard
+## Off the clock
 
-🐈 I foster street kittens until they find a home  
-🏃‍♀️ I've run one 5K so far  
-🕯️ I love candles, small notebooks and stationery  
-🎓 I spent a semester at Minnesota State University, Mankato
+<img src="images/icon-medal.png" width="26" align="center" alt=""> I've run exactly one 5K so far<br>
+<img src="images/icon-candle.png" width="26" align="center" alt=""> I love candles, small notebooks and stationery<br>
+<img src="images/icon-globe.png" width="26" align="center" alt=""> I spent a semester at Minnesota State University, Mankato
