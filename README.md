@@ -13,7 +13,6 @@ I'm a Computer Engineering student at Kuwait University, graduating in May 2027.
   <a href="https://github.com/ShathaSerrid/Automobiles-DataBase"><img src="images/automobiles.png" width="32%" alt="Automobiles DB: a marketplace to buy, sell and rent cars"></a>
 </p>
 
-**Itqan** is my capstone: a VR simulation where medical students practise with an AI virtual patient. I led the team of five, helped raise about 900 KD in sponsorship, and the committee nominated us in the top three projects.
 
 ## What I work with
 
