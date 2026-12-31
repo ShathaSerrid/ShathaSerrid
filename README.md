@@ -8,7 +8,7 @@ I'm a Computer Engineering student at Kuwait University, graduating in May 2027.
 ## Projects
 
 <p>
-  <a href="https://github.com/JanaAbdelaleem/ItQan"><img src="images/itqan.png" width="32%" alt="Itqan: VR patient practice for medical students"></a>
+  <a href="https://github.com/ShathaSerrid/Itqan"><img src="images/itqan.png" width="32%" alt="Itqan: VR patient practice for medical students"></a>
   <a href="https://github.com/ShathaSerrid/praxearch"><img src="images/praxearch.png" width="32%" alt="Praxearch: a search engine for clinical teaching cases"></a>
   <a href="https://github.com/ShathaSerrid/Automobiles-DataBase"><img src="images/automobiles.png" width="32%" alt="Automobiles DB: a marketplace to buy, sell and rent cars"></a>
 </p>
